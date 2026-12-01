@@ -1,0 +1,4 @@
+test,questions,correct,passed
+number reading (both datasets),12,1.0,True
+clear-winner cards (olist),18,1.0,True
+clear-winner cards (bank),18,1.0,True

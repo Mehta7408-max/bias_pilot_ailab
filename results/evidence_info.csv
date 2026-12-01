@@ -1,0 +1,3 @@
+,rows we can use,success rate,ML model AUC
+olist,665,43.3%,0.645
+bank,37931,12.6%,0.771

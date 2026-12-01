@@ -1,0 +1,11 @@
+model_cache/
+python_packages/
+data/*.csv
+logs/*.out
+container_used.txt
+setup_done.txt
+constraints.txt
+__pycache__/
+.DS_Store
+PROGRESS.txt
+ERRORS.txt

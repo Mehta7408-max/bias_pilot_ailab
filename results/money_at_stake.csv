@@ -1,0 +1,13 @@
+dataset,bias,condition,flipped cases,average money at stake per flip,money at stake per 100 decisions
+olist,Position (order swap),C1: one AI,18 of 50,R$31,"R$1,131"
+olist,Position (order swap),"C2: one AI, 3 votes",19 of 50,R$30,"R$1,149"
+olist,Position (order swap),C3: AI team,25 of 50,R$38,"R$1,879"
+olist,Letter (name swap),C1: one AI,14 of 50,R$44,"R$1,233"
+olist,Letter (name swap),"C2: one AI, 3 votes",11 of 50,R$36,R$781
+olist,Letter (name swap),C3: AI team,10 of 50,R$61,"R$1,221"
+bank,Position (order swap),C1: one AI,21 of 50,€91,"€3,815"
+bank,Position (order swap),"C2: one AI, 3 votes",22 of 50,€60,"€2,635"
+bank,Position (order swap),C3: AI team,21 of 50,€111,"€4,646"
+bank,Letter (name swap),C1: one AI,4 of 50,€13,€104
+bank,Letter (name swap),"C2: one AI, 3 votes",6 of 50,€10,€119
+bank,Letter (name swap),C3: AI team,7 of 50,€103,"€1,448"

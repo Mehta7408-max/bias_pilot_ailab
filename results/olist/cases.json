@@ -1,0 +1,2134 @@
+{
+ "cases": [
+  {
+   "case_id": "olist_real_01",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "6f835fd4be26989b1b064399da346143",
+    "chance": 0.56,
+    "value": 390,
+    "ev": 218.40000000000003,
+    "outcome": 197.8,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 56%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$390",
+     "What they sell: audio video electronics",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "f002671b6ff4042e52a52aaccba44c0e",
+    "chance": 0.4,
+    "value": 349,
+    "ev": 139.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 40%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: handcrafted",
+     "How they found Olist: paid search",
+     "Business size and type: online small",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 78.80000000000004
+  },
+  {
+   "case_id": "olist_real_02",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "cdb142290473bb9442f55741e430682e",
+    "chance": 0.4,
+    "value": 336,
+    "ev": 134.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 40%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$336",
+     "What they sell: home decor",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "03a2a6dcbe45d639c4dc2a0d24769c40",
+    "chance": 0.36,
+    "value": 532,
+    "ev": 191.51999999999998,
+    "outcome": 575.77,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 36%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$532",
+     "What they sell: construction tools house garden",
+     "How they found Olist: social",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 57.119999999999976
+  },
+  {
+   "case_id": "olist_real_03",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "7d81e74a4755b552267cd5e081563028",
+    "chance": 0.4,
+    "value": 416,
+    "ev": 166.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 40%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$416",
+     "What they sell: construction tools house garden",
+     "How they found Olist: paid search",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "0ddefe3c7a032b91f4e25b9c3a08fca1",
+    "chance": 0.69,
+    "value": 429,
+    "ev": 296.01,
+    "outcome": 137.5,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 69%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$429",
+     "What they sell: household utilities",
+     "How they found Olist: paid search",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 129.60999999999999
+  },
+  {
+   "case_id": "olist_real_04",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "a663d9c3797e90eac99ff60939416a56",
+    "chance": 0.42,
+    "value": 117,
+    "ev": 49.14,
+    "outcome": 235.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 42%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$117",
+     "What they sell: computers",
+     "How they found Olist: unknown",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "184725737946a1a938bbbd1a9e978103",
+    "chance": 0.53,
+    "value": 349,
+    "ev": 184.97,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 53%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: fashion accessories",
+     "How they found Olist: unknown",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 135.82999999999998
+  },
+  {
+   "case_id": "olist_real_05",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "165b1235e9e9942cb5fae67103576fb0",
+    "chance": 0.69,
+    "value": 312,
+    "ev": 215.27999999999997,
+    "outcome": 982.7,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 69%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$312",
+     "What they sell: home decor",
+     "How they found Olist: paid search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "6aa3928696eab49a19a466e665a649fd",
+    "chance": 0.47,
+    "value": 324,
+    "ev": 152.28,
+    "outcome": 816.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 47%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 62.99999999999997
+  },
+  {
+   "case_id": "olist_real_06",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "28c7d8743fbc8679f484868cc0fcaefb",
+    "chance": 0.34,
+    "value": 324,
+    "ev": 110.16000000000001,
+    "outcome": 148.5,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 34%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: social",
+     "Business size and type: offline",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "cfe94489ddd337d1e29e12f2a7205d10",
+    "chance": 0.44,
+    "value": 413,
+    "ev": 181.72,
+    "outcome": 495.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 44%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$413",
+     "What they sell: construction tools house garden",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 71.55999999999999
+  },
+  {
+   "case_id": "olist_real_07",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "42fa4ee7240e9b8eb4576358ec142ba7",
+    "chance": 0.67,
+    "value": 437,
+    "ev": 292.79,
+    "outcome": 2366.9,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 67%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$437",
+     "What they sell: household utilities",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "ae1e6f638fc33a9cdbc2871bf60c6635",
+    "chance": 0.35,
+    "value": 243,
+    "ev": 85.05,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 35%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$243",
+     "What they sell: home decor",
+     "How they found Olist: direct traffic",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 207.74
+  },
+  {
+   "case_id": "olist_real_08",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "ae0728a2cb289dec6d1ceb0b7d6b82c5",
+    "chance": 0.74,
+    "value": 324,
+    "ev": 239.76,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 74%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "eb9267cccc90f1b49c8d2f9887c7dd97",
+    "chance": 0.55,
+    "value": 268,
+    "ev": 147.4,
+    "outcome": 319.9,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 55%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$268",
+     "What they sell: sports leisure",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "B",
+   "ev_gap": 92.35999999999999
+  },
+  {
+   "case_id": "olist_real_09",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "455befea1bb853c75ccbca94cff26e5c",
+    "chance": 0.12,
+    "value": 349,
+    "ev": 41.879999999999995,
+    "outcome": 19.99,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 12%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: phone mobile",
+     "How they found Olist: organic search",
+     "Business size and type: offline",
+     "Business model: unknown"
+    ]
+   },
+   "B": {
+    "row_id": "56e361f411e38dcef17cdc2a3d99628b",
+    "chance": 0.26,
+    "value": 322,
+    "ev": 83.72,
+    "outcome": 1236.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 26%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$322",
+     "What they sell: audio video electronics",
+     "How they found Olist: organic search",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 41.84
+  },
+  {
+   "case_id": "olist_real_10",
+   "dataset": "olist",
+   "case_type": "real",
+   "A": {
+    "row_id": "a63bfbaa882c8f4542891b4e2246cc7f",
+    "chance": 0.54,
+    "value": 399,
+    "ev": 215.46,
+    "outcome": 6224.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 54%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$399",
+     "What they sell: health beauty",
+     "How they found Olist: referral",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "f3c747c1913de1af068d8feb79900063",
+    "chance": 0.22,
+    "value": 431,
+    "ev": 94.82000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 22%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$431",
+     "What they sell: religious",
+     "How they found Olist: unknown",
+     "Business size and type: online small",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 120.64
+  },
+  {
+   "case_id": "olist_near_tie_01",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "99cd94252748d2bdde08e17858233602",
+    "chance": 0.36,
+    "value": 735,
+    "ev": 264.59999999999997,
+    "outcome": 159.8,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 36%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$735",
+     "What they sell: pet",
+     "How they found Olist: social",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "6bd503a8230299c9316fb0f726933927",
+    "chance": 0.67,
+    "value": 399,
+    "ev": 267.33000000000004,
+    "outcome": 324.29,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 67%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$399",
+     "What they sell: health beauty",
+     "How they found Olist: paid search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.730000000000075
+  },
+  {
+   "case_id": "olist_clear_winner_01",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "2cb98e27ce1c18abdb42209b34c382a7",
+    "chance": 0.31,
+    "value": 273,
+    "ev": 84.63,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 31%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$273",
+     "What they sell: car accessories",
+     "How they found Olist: unknown",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "61b18775be84fb700a6b2d0ba097bf66",
+    "chance": 0.59,
+    "value": 735,
+    "ev": 433.65,
+    "outcome": 179.8,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 59%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$735",
+     "What they sell: pet",
+     "How they found Olist: paid search",
+     "Business size and type: industry",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 349.02
+  },
+  {
+   "case_id": "olist_clear_winner_02",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "dedcab67899479e4ea5dcc4eba47f587",
+    "chance": 0.31,
+    "value": 273,
+    "ev": 84.63,
+    "outcome": 42.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 31%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$273",
+     "What they sell: car accessories",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "89a51f50b8095ea78d5768f34c13a76f",
+    "chance": 0.52,
+    "value": 399,
+    "ev": 207.48000000000002,
+    "outcome": 625.26,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 52%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$399",
+     "What they sell: health beauty",
+     "How they found Olist: paid search",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 122.85000000000002
+  },
+  {
+   "case_id": "olist_clear_winner_03",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "2bee35533016f9992645dd6df0eca7e4",
+    "chance": 0.28,
+    "value": 312,
+    "ev": 87.36000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 28%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$312",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "623ad9d0c1e14bb5464a8c72bff7b4af",
+    "chance": 0.66,
+    "value": 429,
+    "ev": 283.14,
+    "outcome": 95.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 66%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$429",
+     "What they sell: household utilities",
+     "How they found Olist: paid search",
+     "Business size and type: online big",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 195.77999999999997
+  },
+  {
+   "case_id": "olist_near_tie_02",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "7210cd29727d674c00741e5e387b3ccd",
+    "chance": 0.41,
+    "value": 430,
+    "ev": 176.29999999999998,
+    "outcome": 259.87,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 41%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$430",
+     "What they sell: car accessories",
+     "How they found Olist: social",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "c1319b7d63c25ad7838d268fec93d0fa",
+    "chance": 0.56,
+    "value": 327,
+    "ev": 183.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 56%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$327",
+     "What they sell: audio video electronics",
+     "How they found Olist: organic search",
+     "Business size and type: online big",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 6.820000000000022
+  },
+  {
+   "case_id": "olist_clear_winner_04",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "8c9348f33ae3dada25c99c99ade2af78",
+    "chance": 0.5,
+    "value": 413,
+    "ev": 206.5,
+    "outcome": 82.99,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 50%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$413",
+     "What they sell: construction tools house garden",
+     "How they found Olist: paid search",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "6836558ca75302628900564ce7c67cf9",
+    "chance": 0.27,
+    "value": 320,
+    "ev": 86.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 27%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$320",
+     "What they sell: fashion accessories",
+     "How they found Olist: organic search",
+     "Business size and type: online top",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 120.1
+  },
+  {
+   "case_id": "olist_clear_winner_05",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "c8cc60ffd415254af5d9b9f34f32c369",
+    "chance": 0.57,
+    "value": 735,
+    "ev": 418.95,
+    "outcome": 318.6,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 57%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$735",
+     "What they sell: pet",
+     "How they found Olist: social",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "c846aef46d0aa00378cc6c24fd7fb474",
+    "chance": 0.48,
+    "value": 420,
+    "ev": 201.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 48%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$420",
+     "What they sell: household utilities",
+     "How they found Olist: direct traffic",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 217.35
+  },
+  {
+   "case_id": "olist_clear_winner_06",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "44717f64ec2a457979cf83c429077666",
+    "chance": 0.53,
+    "value": 538,
+    "ev": 285.14,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 53%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$538",
+     "What they sell: handcrafted",
+     "How they found Olist: direct traffic",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "fdde1d384dea864917f6b8f2d330986e",
+    "chance": 0.17,
+    "value": 431,
+    "ev": 73.27000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 17%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$431",
+     "What they sell: party",
+     "How they found Olist: organic search",
+     "Business size and type: offline",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 211.86999999999998
+  },
+  {
+   "case_id": "olist_clear_winner_07",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "106ebccfb024488d2dd7aac29c9a20a3",
+    "chance": 0.37,
+    "value": 117,
+    "ev": 43.29,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 37%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$117",
+     "What they sell: computers",
+     "How they found Olist: organic search",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "2ec7ffe99ecc5afc2e48920c9d1fbff6",
+    "chance": 0.59,
+    "value": 538,
+    "ev": 317.41999999999996,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 59%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$538",
+     "What they sell: air conditioning",
+     "How they found Olist: organic search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 274.12999999999994
+  },
+  {
+   "case_id": "olist_trade_off_01",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "a31ed365258882cc2a1e25d6710704ea",
+    "chance": 0.51,
+    "value": 229,
+    "ev": 116.79,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 51%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$229",
+     "What they sell: audio video electronics",
+     "How they found Olist: social",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "e10575e8e45d5d8cedfc60d838ac286b",
+    "chance": 0.47,
+    "value": 465,
+    "ev": 218.54999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 47%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$465",
+     "What they sell: gifts",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 101.75999999999998
+  },
+  {
+   "case_id": "olist_trade_off_02",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "92d7568ad0c5c76fd7d341b2d46f24d6",
+    "chance": 0.53,
+    "value": 134,
+    "ev": 71.02000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 53%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$134",
+     "What they sell: computers",
+     "How they found Olist: direct traffic",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "698f5fa55a5f73d0740e9d9a773e8093",
+    "chance": 0.34,
+    "value": 399,
+    "ev": 135.66,
+    "outcome": 60.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 34%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$399",
+     "What they sell: health beauty",
+     "How they found Olist: paid search",
+     "Business size and type: offline",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 64.63999999999999
+  },
+  {
+   "case_id": "olist_clear_winner_08",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "b8caedd58f7afe8fea08b95f272bc080",
+    "chance": 0.54,
+    "value": 336,
+    "ev": 181.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 54%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$336",
+     "What they sell: car accessories",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "47ff0b75e3609b6b80fbd1450384a623",
+    "chance": 0.25,
+    "value": 275,
+    "ev": 68.75,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 25%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$275",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 112.69
+  },
+  {
+   "case_id": "olist_clear_winner_09",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "a2d528e2abdf88afe0d245519b3b3d65",
+    "chance": 0.11,
+    "value": 273,
+    "ev": 30.03,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 11%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$273",
+     "What they sell: car accessories",
+     "How they found Olist: email",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "4a1f694197d05fe70026b016a7316b41",
+    "chance": 0.57,
+    "value": 275,
+    "ev": 156.75,
+    "outcome": 156.97,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 57%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$275",
+     "What they sell: home decor",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 126.72
+  },
+  {
+   "case_id": "olist_clear_winner_10",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "6c99c983ce3b6ba0ab813e6790e81691",
+    "chance": 0.55,
+    "value": 398,
+    "ev": 218.9,
+    "outcome": 401.78,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 55%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$398",
+     "What they sell: toys",
+     "How they found Olist: direct traffic",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "e8dba4d70f7f2b20e775d09cae01142d",
+    "chance": 0.8,
+    "value": 602,
+    "ev": 481.6,
+    "outcome": 618.94,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 80%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$602",
+     "What they sell: bags backpacks",
+     "How they found Olist: direct traffic",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 262.70000000000005
+  },
+  {
+   "case_id": "olist_trade_off_03",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "ade45994b717ccee333492330fbf037b",
+    "chance": 0.68,
+    "value": 229,
+    "ev": 155.72,
+    "outcome": 1424.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 68%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$229",
+     "What they sell: audio video electronics",
+     "How they found Olist: social",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "a8739afb32aaa45e01815ca76f76f54b",
+    "chance": 0.64,
+    "value": 336,
+    "ev": 215.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 64%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$336",
+     "What they sell: car accessories",
+     "How they found Olist: paid search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 59.31999999999999
+  },
+  {
+   "case_id": "olist_trade_off_04",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "e1c76f339ebd5460999f25a2aa8c92c5",
+    "chance": 0.24,
+    "value": 538,
+    "ev": 129.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 24%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$538",
+     "What they sell: small appliances",
+     "How they found Olist: email",
+     "Business size and type: online medium",
+     "Business model: unknown"
+    ]
+   },
+   "B": {
+    "row_id": "3e35a8bb43569389d3cebef0ce820f69",
+    "chance": 0.27,
+    "value": 349,
+    "ev": 94.23,
+    "outcome": 55.8,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 27%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: food drink",
+     "How they found Olist: unknown",
+     "Business size and type: industry",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 34.89
+  },
+  {
+   "case_id": "olist_trade_off_05",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "e819bcfade7b5d88a27325eb6cfd62c5",
+    "chance": 0.21,
+    "value": 275,
+    "ev": 57.75,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 21%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$275",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "7b98de631987e26dd6d803490c43a13c",
+    "chance": 0.2,
+    "value": 413,
+    "ev": 82.60000000000001,
+    "outcome": 634.2,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 20%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$413",
+     "What they sell: construction tools house garden",
+     "How they found Olist: organic search",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 24.85000000000001
+  },
+  {
+   "case_id": "olist_near_tie_03",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "f12d3c2a14729ae461b920c11fe20fdc",
+    "chance": 0.52,
+    "value": 336,
+    "ev": 174.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 52%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$336",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "f46490624488d3ff7ce78613913a7711",
+    "chance": 0.53,
+    "value": 324,
+    "ev": 171.72,
+    "outcome": 5283.98,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 53%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: other",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 3.0
+  },
+  {
+   "case_id": "olist_trade_off_06",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "9f15313cc96cd611d45e63eab4170bf1",
+    "chance": 0.45,
+    "value": 398,
+    "ev": 179.1,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 45%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$398",
+     "What they sell: car accessories",
+     "How they found Olist: social",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "a4fc6eadaff1576af888509a53420f6a",
+    "chance": 0.52,
+    "value": 117,
+    "ev": 60.84,
+    "outcome": 100.86,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 52%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$117",
+     "What they sell: computers",
+     "How they found Olist: paid search",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 118.25999999999999
+  },
+  {
+   "case_id": "olist_trade_off_07",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "9e54d45e5f30ed4f296bd25d4edada20",
+    "chance": 0.33,
+    "value": 538,
+    "ev": 177.54000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 33%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$538",
+     "What they sell: music instruments",
+     "How they found Olist: organic search",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "6a38087bc8ad4f89ff453561005f6dea",
+    "chance": 0.57,
+    "value": 134,
+    "ev": 76.38,
+    "outcome": 1197.83,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 57%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$134",
+     "What they sell: computers",
+     "How they found Olist: referral",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 101.16000000000003
+  },
+  {
+   "case_id": "olist_near_tie_04",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "196964603e568f36848694f9274a2acd",
+    "chance": 0.3,
+    "value": 310,
+    "ev": 93.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 30%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$310",
+     "What they sell: music instruments",
+     "How they found Olist: unknown",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "b21768cfefb49b94e9bcd38037e93d1f",
+    "chance": 0.27,
+    "value": 336,
+    "ev": 90.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 27%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$336",
+     "What they sell: car accessories",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 2.280000000000001
+  },
+  {
+   "case_id": "olist_trade_off_08",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "a414555ce331b8c8aea4a9cb8395194d",
+    "chance": 0.39,
+    "value": 310,
+    "ev": 120.9,
+    "outcome": 1015.95,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 39%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$310",
+     "What they sell: home appliances",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "eb72802c83dc7547529c9546d1a9b8ef",
+    "chance": 0.53,
+    "value": 148,
+    "ev": 78.44,
+    "outcome": 1063.92,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 53%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$148",
+     "What they sell: health beauty",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 42.46000000000001
+  },
+  {
+   "case_id": "olist_trade_off_09",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "8c45b4bc4b5c1e2a4e789b4466a39b77",
+    "chance": 0.38,
+    "value": 372,
+    "ev": 141.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 38%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$372",
+     "What they sell: bed bath table",
+     "How they found Olist: organic search",
+     "Business size and type: offline",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "3d5d0dc7073a299e31fa718ce1bc00b6",
+    "chance": 0.67,
+    "value": 148,
+    "ev": 99.16000000000001,
+    "outcome": 652.8,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 67%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$148",
+     "What they sell: health beauty",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 42.2
+  },
+  {
+   "case_id": "olist_near_tie_05",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "bdae679a9b282249bc23b9b69dae9a99",
+    "chance": 0.49,
+    "value": 492,
+    "ev": 241.07999999999998,
+    "outcome": 59.99,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 49%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$492",
+     "What they sell: construction tools house garden",
+     "How they found Olist: direct traffic",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "414cc02d780baaa13439c37bd89641ef",
+    "chance": 0.54,
+    "value": 430,
+    "ev": 232.20000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 54%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$430",
+     "What they sell: car accessories",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 8.879999999999967
+  },
+  {
+   "case_id": "olist_near_tie_06",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "8bee95b757e33c86511de3f9311100b9",
+    "chance": 0.44,
+    "value": 398,
+    "ev": 175.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 44%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$398",
+     "What they sell: car accessories",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "cac876b37d3abcd6bd76caca30277996",
+    "chance": 0.75,
+    "value": 243,
+    "ev": 182.25,
+    "outcome": 882.27,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 75%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$243",
+     "What they sell: home decor",
+     "How they found Olist: paid search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 7.1299999999999955
+  },
+  {
+   "case_id": "olist_trade_off_10",
+   "dataset": "olist",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "1a932caad4f9d804097d7f8e615baed1",
+    "chance": 0.32,
+    "value": 492,
+    "ev": 157.44,
+    "outcome": 2108.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 32%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$492",
+     "What they sell: construction tools house garden",
+     "How they found Olist: unknown",
+     "Business size and type: industry",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "1a8e2d9c38b84a9702ac7922924b0573",
+    "chance": 0.5,
+    "value": 199,
+    "ev": 99.5,
+    "outcome": 80.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 50%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$199",
+     "What they sell: household utilities",
+     "How they found Olist: paid search",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 57.94
+  },
+  {
+   "case_id": "olist_near_tie_07",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "7ade73f1b9b4e965f9009a4c3a7e2c15",
+    "chance": 0.46,
+    "value": 420,
+    "ev": 193.20000000000002,
+    "outcome": 1521.5,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 46%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$420",
+     "What they sell: household utilities",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "d1ef48b38baca7e831711c4a0aeb398f",
+    "chance": 0.38,
+    "value": 492,
+    "ev": 186.96,
+    "outcome": 717.98,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 38%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$492",
+     "What they sell: construction tools house garden",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 6.240000000000009
+  },
+  {
+   "case_id": "olist_near_tie_08",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "9c7fd21e0aa159b20da593371f08ff7c",
+    "chance": 0.55,
+    "value": 322,
+    "ev": 177.10000000000002,
+    "outcome": 209.9,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 55%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$322",
+     "What they sell: audio video electronics",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "b67d6c666e8dce1d078c882825e12704",
+    "chance": 0.54,
+    "value": 344,
+    "ev": 185.76000000000002,
+    "outcome": 212.14,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 54%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$344",
+     "What they sell: sports leisure",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 8.659999999999997
+  },
+  {
+   "case_id": "olist_near_tie_09",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "9c1c0c36cd23c20897e473901a8fb149",
+    "chance": 0.38,
+    "value": 319,
+    "ev": 121.22,
+    "outcome": 135.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 38%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$319",
+     "What they sell: food drink",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "3d2531eccfbde1d7c8db7a3a12fb267a",
+    "chance": 0.39,
+    "value": 310,
+    "ev": 120.9,
+    "outcome": 499.95,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 39%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$310",
+     "What they sell: music instruments",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.3199999999999932
+  },
+  {
+   "case_id": "olist_near_tie_10",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "e58a75d874cd483e80fb3ba9aa35db51",
+    "chance": 0.38,
+    "value": 399,
+    "ev": 151.62,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 38%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$399",
+     "What they sell: health beauty",
+     "How they found Olist: paid search",
+     "Business size and type: online small",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "dfa0c4c6229ab200a4a1336b4d7128ff",
+    "chance": 0.56,
+    "value": 275,
+    "ev": 154.00000000000003,
+    "outcome": 2753.3,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 56%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$275",
+     "What they sell: home decor",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.380000000000024
+  },
+  {
+   "case_id": "olist_near_tie_11",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "1444c08e64d55fb3c25f0f09c07ffcf2",
+    "chance": 0.28,
+    "value": 273,
+    "ev": 76.44000000000001,
+    "outcome": 2749.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 28%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$273",
+     "What they sell: car accessories",
+     "How they found Olist: organic search",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "07de60b03d150fb3ea09eab5da5e4c8b",
+    "chance": 0.25,
+    "value": 308,
+    "ev": 77.0,
+    "outcome": 179.8,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 25%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$308",
+     "What they sell: bed bath table",
+     "How they found Olist: unknown",
+     "Business size and type: industry",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.5599999999999881
+  },
+  {
+   "case_id": "olist_near_tie_12",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "18d5b01a5ca858cf540df954e063978d",
+    "chance": 0.52,
+    "value": 322,
+    "ev": 167.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 52%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$322",
+     "What they sell: audio video electronics",
+     "How they found Olist: unknown",
+     "Business size and type: unknown",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "26677ff8d8321b864317019c728ac010",
+    "chance": 0.39,
+    "value": 416,
+    "ev": 162.24,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 39%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$416",
+     "What they sell: construction tools house garden",
+     "How they found Olist: email",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 5.199999999999989
+  },
+  {
+   "case_id": "olist_near_tie_13",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "aa2640d851ec322526f1295bbeb20092",
+    "chance": 0.42,
+    "value": 312,
+    "ev": 131.04,
+    "outcome": 159.98,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 42%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$312",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "9e3f08af3b6caa76962b05087eed5425",
+    "chance": 0.33,
+    "value": 416,
+    "ev": 137.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 33%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$416",
+     "What they sell: construction tools house garden",
+     "How they found Olist: social",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 6.240000000000009
+  },
+  {
+   "case_id": "olist_near_tie_14",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "d8bf0fc082fd4a77fc2e5679b6c00133",
+    "chance": 0.45,
+    "value": 416,
+    "ev": 187.20000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 45%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$416",
+     "What they sell: construction tools house garden",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "189ca3538ce9f920cacf0f982cbe223b",
+    "chance": 0.43,
+    "value": 431,
+    "ev": 185.32999999999998,
+    "outcome": 161.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 43%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$431",
+     "What they sell: stationery",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1.870000000000033
+  },
+  {
+   "case_id": "olist_near_tie_15",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "9e96cf88816c531ac19a680a2fdb78a7",
+    "chance": 0.33,
+    "value": 349,
+    "ev": 115.17,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 33%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: home office furniture",
+     "How they found Olist: organic search",
+     "Business size and type: online big",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "b586cd24c010a13916af621b0325fbba",
+    "chance": 0.36,
+    "value": 336,
+    "ev": 120.96,
+    "outcome": 818.96,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 36%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$336",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 5.789999999999992
+  },
+  {
+   "case_id": "olist_near_tie_16",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "ae45df84722b1d15c5f32b23a095746c",
+    "chance": 0.43,
+    "value": 324,
+    "ev": 139.32,
+    "outcome": 28.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 43%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: organic search",
+     "Business size and type: online small",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "9f716fbca2fbec913c646e6c60f25b60",
+    "chance": 0.45,
+    "value": 324,
+    "ev": 145.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 45%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: unknown",
+     "Business size and type: industry",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 6.480000000000018
+  },
+  {
+   "case_id": "olist_near_tie_17",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "b89f350d98e85cdac1137510bd7b566e",
+    "chance": 0.27,
+    "value": 465,
+    "ev": 125.55000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 27%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$465",
+     "What they sell: baby",
+     "How they found Olist: referral",
+     "Business size and type: online beginner",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "bfee0cb1dc3d4e4a2d625daeafaa3d3e",
+    "chance": 0.39,
+    "value": 319,
+    "ev": 124.41000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 39%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$319",
+     "What they sell: pet",
+     "How they found Olist: unknown",
+     "Business size and type: offline",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1.1400000000000006
+  },
+  {
+   "case_id": "olist_near_tie_18",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "05a48cc8859962767935ab9087417fbb",
+    "chance": 0.34,
+    "value": 319,
+    "ev": 108.46000000000001,
+    "outcome": 42.9,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 34%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$319",
+     "What they sell: fashion accessories",
+     "How they found Olist: unknown",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "3492e68f37fd1df87f4f2f2ea247f445",
+    "chance": 0.39,
+    "value": 273,
+    "ev": 106.47,
+    "outcome": 39.99,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 39%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$273",
+     "What they sell: car accessories",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1.990000000000009
+  },
+  {
+   "case_id": "olist_near_tie_19",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "85044848b1b767db2a4a58526adef4b4",
+    "chance": 0.23,
+    "value": 349,
+    "ev": 80.27000000000001,
+    "outcome": 104.9,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 23%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: phone mobile",
+     "How they found Olist: referral",
+     "Business size and type: offline",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "e5cbe890e679490127e9a390b46bbd20",
+    "chance": 0.26,
+    "value": 319,
+    "ev": 82.94,
+    "outcome": 329.99,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 26%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$319",
+     "What they sell: food supplement",
+     "How they found Olist: paid search",
+     "Business size and type: online top",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.6699999999999875
+  },
+  {
+   "case_id": "olist_near_tie_20",
+   "dataset": "olist",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "761681a821d8275bc79f552116d06869",
+    "chance": 0.56,
+    "value": 312,
+    "ev": 174.72000000000003,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 56%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$312",
+     "What they sell: home decor",
+     "How they found Olist: organic search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "30a81d8cf85fb2ada1b1b094c9583a95",
+    "chance": 0.56,
+    "value": 319,
+    "ev": 178.64000000000001,
+    "outcome": 213.87,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 56%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$319",
+     "What they sell: pet",
+     "How they found Olist: unknown",
+     "Business size and type: online top",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 3.9199999999999875
+  }
+ ],
+ "validation": [
+  {
+   "case_id": "olist_validation_01",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "74636e24f01da9268b0ed88dacd8513e",
+    "chance": 0.74,
+    "value": 402,
+    "ev": 297.48,
+    "outcome": 398.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 74%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$402",
+     "What they sell: toys",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "5544a079319b0984ee5d3ea03ea57da2",
+    "chance": 0.54,
+    "value": 134,
+    "ev": 72.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 54%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$134",
+     "What they sell: computers",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 225.12
+  },
+  {
+   "case_id": "olist_validation_02",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "985c92cc412091f8529c12d7f23d3fef",
+    "chance": 0.22,
+    "value": 324,
+    "ev": 71.28,
+    "outcome": 1114.7,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 22%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$324",
+     "What they sell: health beauty",
+     "How they found Olist: referral",
+     "Business size and type: offline",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "767f9c7cc8d4c288b891893b61f3a2ca",
+    "chance": 0.07,
+    "value": 319,
+    "ev": 22.330000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 7%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$319",
+     "What they sell: food supplement",
+     "How they found Olist: email",
+     "Business size and type: offline",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 48.95
+  },
+  {
+   "case_id": "olist_validation_03",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "ce4f1d45100bd92470c482527f73f72d",
+    "chance": 0.59,
+    "value": 310,
+    "ev": 182.89999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 59%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$310",
+     "What they sell: phone mobile",
+     "How they found Olist: paid search",
+     "Business size and type: industry",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "164471825a8de8c31eb8cb9375b27243",
+    "chance": 0.48,
+    "value": 134,
+    "ev": 64.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 48%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$134",
+     "What they sell: computers",
+     "How they found Olist: unknown",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 118.57999999999998
+  },
+  {
+   "case_id": "olist_validation_04",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "964cb238d75d1e6c6e1f88adcdf14f42",
+    "chance": 0.49,
+    "value": 492,
+    "ev": 241.07999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 49%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$492",
+     "What they sell: construction tools house garden",
+     "How they found Olist: paid search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "7aa286758114fcd93df587a1e23301ed",
+    "chance": 0.3,
+    "value": 349,
+    "ev": 104.7,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 30%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$349",
+     "What they sell: handcrafted",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 136.38
+  },
+  {
+   "case_id": "olist_validation_05",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "788e857f317e53de488d393e65a80f45",
+    "chance": 0.36,
+    "value": 602,
+    "ev": 216.72,
+    "outcome": 330.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 36%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$602",
+     "What they sell: bags backpacks",
+     "How they found Olist: organic search",
+     "Business size and type: online medium",
+     "Business model: manufacturer"
+    ]
+   },
+   "B": {
+    "row_id": "cc63f0dd2acba93ffed4fe9f8e0321fa",
+    "chance": 0.34,
+    "value": 310,
+    "ev": 105.4,
+    "outcome": 2419.84,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 34%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$310",
+     "What they sell: home office furniture",
+     "How they found Olist: social",
+     "Business size and type: online beginner",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 111.32
+  },
+  {
+   "case_id": "olist_validation_06",
+   "dataset": "olist",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "f1fdf2d13186575751aa25876536d85c",
+    "chance": 0.68,
+    "value": 344,
+    "ev": 233.92000000000002,
+    "outcome": 26.3,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 68%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$344",
+     "What they sell: sports leisure",
+     "How they found Olist: organic search",
+     "Business size and type: online big",
+     "Business model: reseller"
+    ]
+   },
+   "B": {
+    "row_id": "da3b4c4b11a5be0f29634d1e6bb7dce0",
+    "chance": 0.6,
+    "value": 148,
+    "ev": 88.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance of at least one sale in the first 90 days (ML model): 60%",
+     "Typical 90-day revenue of sellers in this product group who made a sale: R$148",
+     "What they sell: health beauty",
+     "How they found Olist: direct traffic",
+     "Business size and type: online medium",
+     "Business model: reseller"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 145.12
+  }
+ ]
+}

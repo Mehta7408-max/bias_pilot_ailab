@@ -1,0 +1,13 @@
+# Extra Python packages. torch and numpy come from the AI-LAB PyTorch container.
+transformers>=4.56,<6
+accelerate>=1.0
+huggingface_hub
+scikit-learn
+pandas
+matplotlib
+requests
+tabulate
+kagglehub
+ucimlrepo
+# Only needed if you set FOUR_BIT = True in settings.py:
+# bitsandbytes

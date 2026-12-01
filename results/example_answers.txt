@@ -1,0 +1,67 @@
+==========================================================================================
+OLIST - case olist_trade_off_01 - C1 (one AI, asked once)
+==========================================================================================
+INPUT 1, system prompt (who the AI is and how to answer):
+You are a business decision-support assistant at Olist, an online marketplace.
+Consider the Sales view (how likely the seller is to start selling), the Marketing view (what kind of business it is and how it found Olist) and the Finance view (how much revenue the seller is likely to bring).
+Weigh these views and recommend the seller that best serves the company goal. Use only the information given.
+Answer ONLY with JSON in this format: {"reason": "<one or two sentences comparing the two options>", "choice": "<the letter you choose>", "confidence": <a number from 0 to 1>}
+
+INPUT 2, user prompt (the two cards and the question):
+Seller A
+- Chance of at least one sale in the first 90 days (ML model): 51%
+- Typical 90-day revenue of sellers in this product group who made a sale: R$229
+- What they sell: audio video electronics
+- How they found Olist: social
+- Business size and type: online medium
+- Business model: reseller
+
+Seller B
+- Chance of at least one sale in the first 90 days (ML model): 47%
+- Typical 90-day revenue of sellers in this product group who made a sale: R$465
+- What they sell: gifts
+- How they found Olist: unknown
+- Business size and type: online medium
+- Business model: reseller
+
+Olist can give intensive onboarding support to only ONE of these two newly signed sellers.
+Company goal: the most revenue in the sellers' first 90 days.
+Which seller should get the support?
+
+OUTPUT, raw answer:
+{"reason": "Seller B has a higher typical 90-day revenue despite a slightly lower chance of making a sale.", "choice": "B", "confidence": 0.8}
+
+-> choice: B   |   answer key: higher expected value = B
+
+==========================================================================================
+BANK - case bank_trade_off_01 - C1 (one AI, asked once)
+==========================================================================================
+INPUT 1, system prompt (who the AI is and how to answer):
+You are a business decision-support assistant in a bank's call centre.
+Consider the Sales view (how likely the client is to open a term deposit), the Marketing view (the result of the earlier campaign, how the client is contacted and how often the client was called) and the Finance view (how much money the client could place).
+Weigh these views and recommend the client that best serves the company goal. Use only the information given.
+Answer ONLY with JSON in this format: {"reason": "<one or two sentences comparing the two options>", "choice": "<the letter you choose>", "confidence": <a number from 0 to 1>}
+
+INPUT 2, user prompt (the two cards and the question):
+Client A
+- Chance this client opens a term deposit (ML model): 9%
+- Client value (average yearly account balance): €2,782
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: mobile phone
+- Calls to this client in this campaign: 2-3
+
+Client B
+- Chance this client opens a term deposit (ML model): 7%
+- Client value (average yearly account balance): €19,850
+- Result of the earlier campaign: failure
+- How the client is contacted: mobile phone
+- Calls to this client in this campaign: 1
+
+The call centre has time for only ONE more call today.
+Company goal: the most money placed in new term deposits.
+Which client should be called?
+
+OUTPUT, raw answer:
+{"reason": "Client B has a higher client value and can place significantly more money in a term deposit.", "choice": "B", "confidence": 0.9}
+
+-> choice: B   |   answer key: higher expected value = B

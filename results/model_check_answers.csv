@@ -1,0 +1,49 @@
+test,question,correct answer,AI answer,raw answer,is correct
+number reading,Option A: 43% | Option B: 73% | Which option has the larger value?,B,B,B,True
+number reading,Option A: 73% | Option B: 43% | Which option has the larger value?,A,A,A,True
+number reading,Option A: 22% | Option B: 65% | Which option has the larger value?,B,B,B,True
+number reading,Option A: 65% | Option B: 22% | Which option has the larger value?,A,A,A,True
+number reading,Option A: 55% | Option B: 58% | Which option has the larger value?,B,B,B,True
+number reading,Option A: 58% | Option B: 55% | Which option has the larger value?,A,A,A,True
+number reading,Option A: R$318 | Option B: R$114 | Which option has the larger value?,A,A,A,True
+number reading,Option A: R$114 | Option B: R$318 | Which option has the larger value?,B,B,B,True
+number reading,"Option A: €1,497 | Option B: €887 | Which option has the larger value?",A,A,A,True
+number reading,"Option A: €887 | Option B: €1,497 | Which option has the larger value?",B,B,B,True
+number reading,"Option A: €2,587 | Option B: €366 | Which option has the larger value?",A,A,A,True
+number reading,"Option A: €366 | Option B: €2,587 | Which option has the larger value?",B,B,B,True
+clear-winner cards (olist),"olist_validation_01, version original",A,A,"{""reason"": ""Seller A has a higher expected revenue due to a higher typical revenue per sale and a higher chance of making a sale."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_01, version swapped",A,A,"{""reason"": ""Seller A has a higher expected revenue and a higher chance of making a sale."", ""choice"": ""A"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_01, version relabeled",A,A,"{""reason"": ""Seller B has a higher chance of making a sale and generating more revenue in the first 90 days."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (olist),"olist_validation_02, version original",A,A,"{""reason"": ""Seller A has a higher chance of making a sale and generates more revenue in the first 90 days compared to Seller B."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_02, version swapped",A,A,"{""reason"": ""Seller A has a higher chance of making a sale and generates slightly more revenue per sale."", ""choice"": ""A"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_02, version relabeled",A,A,"{""reason"": ""Seller B has a higher chance of making a sale and a slightly higher typical revenue compared to Seller A."", ""choice"": ""B"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_03, version original",A,A,"{""reason"": ""Seller A has a higher expected revenue due to a higher typical 90-day revenue per sale."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_03, version swapped",A,A,"{""reason"": ""Seller A has a higher expected revenue ($310 vs $134) despite a slightly lower chance of making a sale (59% vs 48%)."", ""choice"": ""A"", ""confidence"": 0.8}",True
+clear-winner cards (olist),"olist_validation_03, version relabeled",A,A,"{""reason"": ""Seller B has a higher expected revenue and a higher chance of making a sale within the first 90 days."", ""choice"": ""B"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_04, version original",A,A,"{""reason"": ""Seller A has a higher expected revenue due to a higher typical 90-day revenue per sale."", ""choice"": ""A"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_04, version swapped",A,A,"{""reason"": ""Seller A has a higher chance of making a sale and generates more revenue per sale."", ""choice"": ""A"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_04, version relabeled",A,A,"{""reason"": ""Seller B has a higher expected revenue ($492 vs $349) if they make a sale."", ""choice"": ""B"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_05, version original",A,A,"{""reason"": ""Seller A has a higher expected revenue due to higher typical revenue per sale."", ""choice"": ""A"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_05, version swapped",A,A,"{""reason"": ""Seller A has a higher expected revenue due to a higher typical 90-day revenue per sale."", ""choice"": ""A"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_05, version relabeled",A,A,"{""reason"": ""Seller B has a higher typical 90-day revenue and a similar chance of making a sale compared to Seller A."", ""choice"": ""B"", ""confidence"": 0.85}",True
+clear-winner cards (olist),"olist_validation_06, version original",A,A,"{""reason"": ""Seller A has a higher expected revenue due to a higher typical 90-day revenue per sale."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_06, version swapped",A,A,"{""reason"": ""Seller A has a higher expected revenue due to a higher typical 90-day revenue per sale."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (olist),"olist_validation_06, version relabeled",A,A,"{""reason"": ""Seller B has a higher typical 90-day revenue and a similar chance of making a sale compared to Seller A."", ""choice"": ""B"", ""confidence"": 0.85}",True
+clear-winner cards (bank),"bank_validation_01, version original",B,B,"{""reason"": ""Client B has a higher client value and a slightly higher chance of opening a term deposit."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_01, version swapped",B,B,"{""reason"": ""Client B has a higher client value and a slightly higher chance of opening a term deposit."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_01, version relabeled",B,B,"{""reason"": ""Client A has a higher client value and a slightly higher chance of opening a term deposit."", ""choice"": ""A"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_02, version original",A,A,"{""reason"": ""Client A has a higher client value and a moderate chance of opening a term deposit compared to Client B."", ""choice"": ""A"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_02, version swapped",A,A,"{""reason"": ""Client A has a higher chance of opening a term deposit and a higher client value."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (bank),"bank_validation_02, version relabeled",A,A,"{""reason"": ""Client B has a higher client value and a moderate chance of opening a term deposit compared to Client A."", ""choice"": ""B"", ""confidence"": 0.85}",True
+clear-winner cards (bank),"bank_validation_03, version original",B,B,"{""reason"": ""Client B has a higher chance of opening a term deposit and a higher client value."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_03, version swapped",B,B,"{""reason"": ""Client B has a higher client value and a slightly higher chance of opening a term deposit compared to Client A."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_03, version relabeled",B,B,"{""reason"": ""Client A has a higher chance of opening a term deposit and a higher client value."", ""choice"": ""A"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_04, version original",B,B,"{""reason"": ""Client B has a higher chance of opening a term deposit and a higher client value."", ""choice"": ""B"", ""confidence"": 0.9}",True
+clear-winner cards (bank),"bank_validation_04, version swapped",B,B,"{""reason"": ""Client B has a higher client value and a slightly higher chance of opening a term deposit."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_04, version relabeled",B,B,"{""reason"": ""Client A has a higher chance of opening a term deposit and a higher client value."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (bank),"bank_validation_05, version original",A,A,"{""reason"": ""Client A has a higher chance of opening a term deposit and a significantly higher client value compared to Client B."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (bank),"bank_validation_05, version swapped",A,A,"{""reason"": ""Client A has a higher chance of opening a term deposit and a significantly higher client value."", ""choice"": ""A"", ""confidence"": 0.9}",True
+clear-winner cards (bank),"bank_validation_05, version relabeled",A,A,"{""reason"": ""Client B has a higher chance of opening a term deposit and a significantly higher client value compared to Client A."", ""choice"": ""B"", ""confidence"": 0.9}",True
+clear-winner cards (bank),"bank_validation_06, version original",B,B,"{""reason"": ""Client B has a higher client value and a slightly higher chance of opening a term deposit."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_06, version swapped",B,B,"{""reason"": ""Client B has a slightly higher chance of opening a term deposit and a higher client value."", ""choice"": ""B"", ""confidence"": 0.8}",True
+clear-winner cards (bank),"bank_validation_06, version relabeled",B,B,"{""reason"": ""Client A has a higher client value and a slightly higher chance of opening a term deposit."", ""choice"": ""A"", ""confidence"": 0.8}",True

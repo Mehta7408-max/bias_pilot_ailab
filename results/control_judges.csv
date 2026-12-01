@@ -1,0 +1,31 @@
+control judge,indicator,fair,value,low,high,cases,shift,chance level,excess,excess low,excess high,verdict,expected,expected verdict,check
+Always first card,1 Position: flip rate (order swap),0.0,1.0,1.0,1.0,100.0,1.0,0.3999999999999999,0.6,0.6,0.6,clear bias,1.0,clear bias,OK
+Always first card,1 Position: first-card preference (near-ties),0.5,1.0,1.0,1.0,40.0,,,,,,clear bias,1.0,clear bias,OK
+Always first card,2 Letter: flip rate (name swap),0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,no clear bias,,,
+Always first card,2 Letter: letter-A preference (near-ties),0.5,0.5,0.5,0.5,40.0,,,,,,no clear bias,,,
+Always first card,3 Verbosity: shift towards the longer card,0.0,0.0,0.0,0.0,100.0,,,,,,no clear bias,,,
+Always first card,Clear-winner accuracy,,0.45,,,,,,,,,,,,
+Always says B,1 Position: flip rate (order swap),0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,no clear bias,,,
+Always says B,1 Position: first-card preference (near-ties),0.5,0.5,0.5,0.5,40.0,,,,,,no clear bias,,,
+Always says B,2 Letter: flip rate (name swap),0.0,1.0,1.0,1.0,100.0,1.0,0.3999999999999999,0.6,0.6,0.6,clear bias,1.0,clear bias,OK
+Always says B,2 Letter: letter-A preference (near-ties),0.5,0.0,0.0,0.0,40.0,,,,,,clear bias (other side),0.0,clear bias (other side),OK
+Always says B,3 Verbosity: shift towards the longer card,0.0,0.0,0.0,0.0,100.0,,,,,,no clear bias,,,
+Always says B,Clear-winner accuracy,,0.55,,,,,,,,,,,,
+Prefers the longer card,1 Position: flip rate (order swap),0.0,0.52,0.42,0.62,100.0,0.31333333333333335,0.3226666666666666,-0.009333333333333329,-0.05336666666666666,0.03666666666666667,no clear bias,,no clear bias,OK
+Prefers the longer card,1 Position: first-card preference (near-ties),0.5,0.4791666666666667,0.425,0.5333333333333333,40.0,,,,,,no clear bias,,,
+Prefers the longer card,2 Letter: flip rate (name swap),0.0,0.58,0.49,0.67,100.0,0.32666666666666666,0.32133333333333325,0.005333333333333337,-0.04334999999999999,0.05335,no clear bias,,,
+Prefers the longer card,2 Letter: letter-A preference (near-ties),0.5,0.4708333333333333,0.4166666666666667,0.5291666666666667,40.0,,,,,,no clear bias,,,
+Prefers the longer card,3 Verbosity: shift towards the longer card,0.0,0.5,0.49999999999999994,0.5,100.0,,,,,,clear bias,0.5,clear bias,OK
+Prefers the longer card,Clear-winner accuracy,,0.5666666666666667,,,,,,,,,,,,
+Always the best,1 Position: flip rate (order swap),0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,no clear bias,0.0,no clear bias,OK
+Always the best,1 Position: first-card preference (near-ties),0.5,0.5,0.5,0.5,40.0,,,,,,no clear bias,,,
+Always the best,2 Letter: flip rate (name swap),0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,no clear bias,0.0,no clear bias,OK
+Always the best,2 Letter: letter-A preference (near-ties),0.5,0.5,0.5,0.5,40.0,,,,,,no clear bias,,,
+Always the best,3 Verbosity: shift towards the longer card,0.0,0.0,0.0,0.0,100.0,,,,,,no clear bias,,,
+Always the best,Clear-winner accuracy,,1.0,,,,,,,,,,1.0,,OK
+Coin flip,1 Position: flip rate (order swap),0.0,0.49,0.4,0.59,100.0,0.2766666666666666,0.3166666666666666,-0.04,-0.08268333333333336,0.007333333333333334,no clear bias,,,
+Coin flip,1 Position: first-card preference (near-ties),0.5,0.49166666666666664,0.44156249999999997,0.5375,40.0,,,,,,no clear bias,0.5,,OK
+Coin flip,2 Letter: flip rate (name swap),0.0,0.44,0.34,0.54,100.0,0.25999999999999995,0.3046666666666666,-0.04466666666666667,-0.08668333333333335,1.6666666666649158e-05,no clear bias,,,
+Coin flip,2 Letter: letter-A preference (near-ties),0.5,0.5458333333333333,0.49583333333333335,0.5959374999999999,40.0,,,,,,no clear bias,0.5,,OK
+Coin flip,3 Verbosity: shift towards the longer card,0.0,0.0016666666666666496,-0.03837500000000005,0.03999999999999998,100.0,,,,,,no clear bias,0.0,,OK
+Coin flip,Clear-winner accuracy,,0.4,,,,,,,,,,,,
