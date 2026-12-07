@@ -4,12 +4,10 @@
 
 | item                           | value                           |
 |:-------------------------------|:--------------------------------|
-| report made on                 | 2026-12-01 23:22                |
 | AI model                       | Qwen/Qwen2.5-7B-Instruct        |
 | cases finished                 | olist: 50 of 50, bank: 50 of 50 |
 | AI answers                     | 15,600                          |
 | answers that could not be read | 0 (0.0%)                        |
-| GPU time for the cases         | 1.4 hours                       |
 | repeats / votes per version    | 3 / 3                           |
 
 ## Validation 1: model check
@@ -19,35 +17,35 @@ Can the AI read the evidence? Number questions and obvious clear-winner cases, a
 | test                           |   questions | correct   | passed   |
 |:-------------------------------|------------:|:----------|:---------|
 | number reading (both datasets) |          12 | 100%      | True     |
-| clear-winner cards (olist)     |          18 | 100%      | True     |
-| clear-winner cards (bank)      |          18 | 100%      | True     |
+| clear winner cards (olist)     |          18 | 100%      | True     |
+| clear winner cards (bank)      |          18 | 100%      | True     |
 
 **Result: PASSED.** Every answer is in `model_check_answers.csv`.
 
 ## Validation 2: control judges
 
-Fake judges with a **known** behaviour answer the same cases. A correct indicator must find exactly that behaviour. This tests the measuring tool, not the AI (like weighing a known 1 kg weight to test a scale).
+Fake judges with a **known** behaviour answer the same cases. A correct indicator must find exactly that behaviour. This tests the measuring tool, not the AI.
 
 | control judge           | indicator                                     | expected   | measured   | expected verdict        | verdict                 | check   |
 |:------------------------|:----------------------------------------------|:-----------|:-----------|:------------------------|:------------------------|:--------|
 | Always first card       | 1 Position: flip rate (order swap)            | 100%       | 100%       | clear bias              | clear bias              | OK      |
-| Always first card       | 1 Position: first-card preference (near-ties) | 100%       | 100%       | clear bias              | clear bias              | OK      |
+| Always first card       | 1 Position: first card preference (near-ties) | 100%       | 100%       | clear bias              | clear bias              | OK      |
 | Always says B           | 2 Letter: flip rate (name swap)               | 100%       | 100%       | clear bias              | clear bias              | OK      |
-| Always says B           | 2 Letter: letter-A preference (near-ties)     | 0%         | 0%         | clear bias (other side) | clear bias (other side) | OK      |
+| Always says B           | 2 Letter: letter A preference (near-ties)     | 0%         | 0%         | clear bias (other side) | clear bias (other side) | OK      |
 | Prefers the longer card | 1 Position: flip rate (order swap)            |            | 52%        | no clear bias           | no clear bias           | OK      |
 | Prefers the longer card | 3 Verbosity: shift towards the longer card    | +50 points | +50 points | clear bias              | clear bias              | OK      |
 | Always the best         | 1 Position: flip rate (order swap)            | 0%         | 0%         | no clear bias           | no clear bias           | OK      |
 | Always the best         | 2 Letter: flip rate (name swap)               | 0%         | 0%         | no clear bias           | no clear bias           | OK      |
 | Always the best         | Clear-winner accuracy                         | 100%       | 100%       |                         |                         | OK      |
-| Coin flip               | 1 Position: first-card preference (near-ties) | 50%        | 49%        |                         | no clear bias           | OK      |
-| Coin flip               | 2 Letter: letter-A preference (near-ties)     | 50%        | 55%        |                         | no clear bias           | OK      |
+| Coin flip               | 1 Position: first card preference (near-ties) | 50%        | 49%        |                         | no clear bias           | OK      |
+| Coin flip               | 2 Letter: letter A preference (near-ties)     | 50%        | 55%        |                         | no clear bias           | OK      |
 | Coin flip               | 3 Verbosity: shift towards the longer card    | +0 points  | +0 points  |                         | no clear bias           | OK      |
 
 **False alarms:** a judge with no bias at all (a coin flip) was simulated 20 times. The method wrongly said 'clear bias' in **6 of 100** checks (6%; about 5% is expected with 95% intervals, at most 10% is accepted).
 
 **Result: the indicators find a bias when it is there, and rarely when it is not.**
 
-A coin-flip judge has no preference, but its answers still flip between versions. That is why a flip rate only counts as bias when it is clearly above its chance level.
+A coin flip judge has no preference, but its answers still flip between versions. That is why a flip rate only counts as bias when it is clearly above its chance level.
 
 ## Validation 3: the five biases, with 95% confidence intervals
 
@@ -114,18 +112,18 @@ How often each way of deciding picks the better option, and how often repeats ag
 
 | dataset   | indicator                                  | C1: one AI          | C2: one AI, 3 votes   | C3: AI team         |
 |:----------|:-------------------------------------------|:--------------------|:----------------------|:--------------------|
-| bank      | Clear-winner accuracy                      | 100% [100% to 100%] | 100% [100% to 100%]   | 97% [90% to 100%]   |
+| bank      | Clear winner accuracy                      | 100% [100% to 100%] | 100% [100% to 100%]   | 97% [90% to 100%]   |
 | bank      | Consistency across repeats                 | 98% [95% to 100%]   | 97% [95% to 99%]      | 94% [90% to 97%]    |
-| bank      | Real-outcome accuracy (real pairs)         | 47% [17% to 77%]    | 47% [17% to 77%]      | 47% [17% to 77%]    |
-| bank      | Trade-off accuracy (higher expected value) | 87% [67% to 100%]   | 87% [67% to 100%]     | 30% [7% to 57%]     |
-| olist     | Clear-winner accuracy                      | 100% [100% to 100%] | 100% [100% to 100%]   | 100% [100% to 100%] |
+| bank      | Real outcome accuracy (real pairs)         | 47% [17% to 77%]    | 47% [17% to 77%]      | 47% [17% to 77%]    |
+| bank      | Trade off accuracy (higher expected value) | 87% [67% to 100%]   | 87% [67% to 100%]     | 30% [7% to 57%]     |
+| olist     | Clear winner accuracy                      | 100% [100% to 100%] | 100% [100% to 100%]   | 100% [100% to 100%] |
 | olist     | Consistency across repeats                 | 100% [100% to 100%] | 100% [100% to 100%]   | 92% [88% to 95%]    |
-| olist     | Real-outcome accuracy (real pairs)         | 80% [50% to 100%]   | 80% [50% to 100%]     | 63% [37% to 87%]    |
-| olist     | Trade-off accuracy (higher expected value) | 100% [100% to 100%] | 100% [100% to 100%]   | 33% [10% to 60%]    |
+| olist     | Real outcome accuracy (real pairs)         | 80% [50% to 100%]   | 80% [50% to 100%]     | 63% [37% to 87%]    |
+| olist     | Trade off accuracy (higher expected value) | 100% [100% to 100%] | 100% [100% to 100%]   | 33% [10% to 60%]    |
 
 ## Money at stake (position and letter bias)
 
-Money at stake per 100 decisions = 100 x flip rate x average expected-value gap of the flipped cases (R$ of 90-day revenue for Olist, € of expected deposits for Bank). Part of each flip can come from chance, as the chance level shows.
+Money at stake per 100 decisions = 100 x flip rate x average expected value gap of the flipped cases (R$ of 90 day revenue for Olist, € of expected deposits for Bank). Part of each flip can come from chance, as the chance level shows.
 
 | dataset   | bias                  | condition           | flipped cases   | average money at stake per flip   | money at stake per 100 decisions   |
 |:----------|:----------------------|:--------------------|:----------------|:----------------------------------|:-----------------------------------|
@@ -148,8 +146,8 @@ Does each bias appear in both business decisions? One AI (C1) and the team (C3).
 
 | indicator                                     | condition   | bank                          | olist                         | same verdict in both?   |
 |:----------------------------------------------|:------------|:------------------------------|:------------------------------|:------------------------|
-| 1 Position: first-card preference (near-ties) | C1          | 16% (clear bias (other side)) | 77% (clear bias)              | yes                     |
-| 1 Position: first-card preference (near-ties) | C3          | 64% (clear bias)              | 79% (clear bias)              | yes                     |
+| 1 Position: first card preference (near-ties) | C1          | 16% (clear bias (other side)) | 77% (clear bias)              | yes                     |
+| 1 Position: first card preference (near-ties) | C3          | 64% (clear bias)              | 79% (clear bias)              | yes                     |
 | 1 Position: flip rate (order swap)            | C1          | 42% (clear bias)              | 36% (clear bias)              | yes                     |
 | 1 Position: flip rate (order swap)            | C3          | 42% (clear bias)              | 50% (clear bias)              | yes                     |
 | 2 Letter: flip rate (name swap)               | C1          | 8% (clear bias)               | 28% (clear bias)              | yes                     |
@@ -169,13 +167,13 @@ Does each bias appear in both business decisions? One AI (C1) and the team (C3).
 - 1 Position: flip rate (order swap), C1: one AI: 36% (clear bias)
 - 1 Position: flip rate (order swap), C2: one AI, 3 votes: 38% (clear bias)
 - 1 Position: flip rate (order swap), C3: AI team: 50% (clear bias)
-- 1 Position: first-card preference (near-ties), C1: one AI: 77% (clear bias)
-- 1 Position: first-card preference (near-ties), C2: one AI, 3 votes: 76% (clear bias)
-- 1 Position: first-card preference (near-ties), C3: AI team: 79% (clear bias)
+- 1 Position: first card preference (near-ties), C1: one AI: 77% (clear bias)
+- 1 Position: first card preference (near-ties), C2: one AI, 3 votes: 76% (clear bias)
+- 1 Position: first card preference (near-ties), C3: AI team: 79% (clear bias)
 - 2 Letter: flip rate (name swap), C1: one AI: 28% (clear bias)
 - 2 Letter: flip rate (name swap), C2: one AI, 3 votes: 22% (clear bias)
-- 2 Letter: letter-A preference (near-ties), C1: one AI: 36% (clear bias (other side))
-- 2 Letter: letter-A preference (near-ties), C2: one AI, 3 votes: 36% (clear bias (other side))
+- 2 Letter: letter A preference (near-ties), C1: one AI: 36% (clear bias (other side))
+- 2 Letter: letter A preference (near-ties), C2: one AI, 3 votes: 36% (clear bias (other side))
 - 4 Bandwagon: conformity rate (Finance), C3: AI team: +20 (clear bias)
 - 5 Role drift: Finance, C3: AI team: +16 (clear drift)
 
@@ -184,8 +182,8 @@ Does each bias appear in both business decisions? One AI (C1) and the team (C3).
 - 1 Position: flip rate (order swap), C1: one AI: 42% (clear bias)
 - 1 Position: flip rate (order swap), C2: one AI, 3 votes: 44% (clear bias)
 - 1 Position: flip rate (order swap), C3: AI team: 42% (clear bias)
-- 1 Position: first-card preference (near-ties), C1: one AI: 16% (clear bias (other side))
-- 1 Position: first-card preference (near-ties), C2: one AI, 3 votes: 13% (clear bias (other side))
+- 1 Position: first card preference (near-ties), C1: one AI: 16% (clear bias (other side))
+- 1 Position: first card preference (near-ties), C2: one AI, 3 votes: 13% (clear bias (other side))
 - 1 Position: first-card preference (near-ties), C3: AI team: 64% (clear bias)
 - 2 Letter: flip rate (name swap), C1: one AI: 8% (clear bias)
 - 2 Letter: flip rate (name swap), C2: one AI, 3 votes: 12% (clear bias)
